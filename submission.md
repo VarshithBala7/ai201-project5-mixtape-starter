@@ -204,7 +204,6 @@ still works unchanged.
 ## git log --oneline
 
 Commit history on the bugfix/mixtape branch shows 3 separate fix: commits, 
-one per bug: "fix: add missing notification call in rate_song()", 
-"fix: deduplicate search results caused by many-to-many tag join", and 
-"fix: remove erroneous Sunday exclusion in streak increment logic". 
-(Screenshot attached separately in Course Portal submission.)
+one per bug fix, each with a descriptive message and fix: prefix.
+
+![git log output](git-log-screenshot.png)
